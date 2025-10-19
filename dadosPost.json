@@ -1,0 +1,24 @@
+[
+    {
+        "titulo": "Dicas de Programação em JavaScript",
+        "conteudo": "Neste post vamos explorar closures e escopo.",
+        "autor_id": 1
+    },
+    {
+        "titulo": "Node.js com MySQL",
+        "conteudo": "Aprenda a integrar banco de dados relacional com Node.js.",
+        "autor_id": 2
+    },
+
+    {
+        "titulo": "SQL na Prática",
+        "conteudo": "Entenda como usar INNER JOIN para relacionar tabelas.",
+        "autor_id": 3
+    },
+    {
+        "titulo": "Boas Práticas em API REST",
+        "conteudo": "Estruture sua API com rotas claras e organizadas.",
+        "autor_id": 4
+    }
+
+]
